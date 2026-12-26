@@ -1,0 +1,28 @@
+About me
+My name is Nenad Marković, and I am a software developer based in Kragujevac, Serbia.
+I began my career as a self-taught software developer and later enrolled in a Computer Science program at the University of the People, where I am currently pursuing my degree.
+My first major professional experience in software development involved building a user interface for Inery's decentralized blockchain database. I also worked as an AI evaluator, contributing to the development of AI models capable of performing programming tasks using JavaScript and Python.
+My professional background also includes experience in computer repair and technical support, as well as working for a cable television and Internet service provider (ISP).
+I also worked for a national television broadcaster in Serbia, where I was responsible for establishing remote video transmission links with the television studio using Teradek equipment during live broadcasts.
+Over the years, I have developed websites for several small businesses, including Kragujexpress, Fabrika Pice, Soko In, and Gabrielin kutak, as well as a custom WordPress theme for Kragujevčani, a local Serbian news portal.
+
+In addition to commercial websites, I have also developed websites for rural communities. One example is Dulene.in.rs, a website dedicated to Dulene, a small mountain village in central Serbia.
+Personal projects
+I developed a custom content management system using Next.js for Cosmos Info, an independent online magazine dedicated to popular science and culture.
+Another of my projects is Najkviz, an independent quiz platform for which I am the sole software developer.
+As part of this project, I developed Kadar, a desktop application built with Electron.js, designed to produce quiz videos for social media platforms, including TikTok, YouTube, and Instagram.
+I have also been working on an application that combines the SearX metasearch engine, artificial intelligence, and RSS feeds, aiming to help users discover and follow online content beyond geographical restrictions and the limitations imposed by corporate platforms.
+I enjoy developing small computer games as a way to experiment with game mechanics, interactive storytelling, and software development. One of my ongoing personal projects is an independent video game that I intend to release on Steam.
+My creative experience also includes video editing, digital content production, and social media management. My creative experience also includes video editing, digital content production, and social media management.
+I previously ran a YouTube channel where I used artificial intelligence to adapt my original fiction stories into experimental short films, drawing inspiration from Chris Marker's La Jetée (1962). The project combined AI-generated imagery, narration, video editing, and cinematic storytelling.
+Although the stories were entirely fictional, some were convincing enough to attract media coverage. The channel is no longer active, and I now focus on writing fiction exclusively in prose.
+
+Linux and open-source technology
+I am a passionate Linux enthusiast, and Linux has been my primary operating system for many years. My preferred distribution is Debian, but I also use lightweight distributions such as antiX to give older computers a new lease on life.
+I am particularly proud of having encouraged many of my friends to switch to Linux and discover the benefits of open-source software.
+Beyond programming
+My interests extend beyond software development. I enjoy experimenting with electronics, exploring amateur radio, and learning about the history of technology. One of my practical electronics projects involved restoring vintage analog radio equipment from the 1980s.
+I have a broad interest in both natural and social sciences, including history, sociology, economics, and law.
+I am an avid film enthusiast, with over 1,000 films rated on IMDb, and a particular appreciation for the work of Ari Aster. My interest in cinema also extends beyond the screen, as I have appeared as an extra in historical films.
+I also enjoy literature, particularly science fiction, and spend part of my free time reading novels, writing popular science articles, and creating short fiction. My first published short story appeared in Koraci, a Serbian literary magazine.
+
