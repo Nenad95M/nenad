@@ -68,7 +68,7 @@ h2 { color: var(--heading); font: 650 1.12rem/1.5 var(--mono); letter-spacing: .
 .portrait figcaption > span:last-child { margin-left: auto; color: var(--detail); }
 .location-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--detail); }
 .background { margin-top: 1.25rem; }
-.background summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: fit-content; list-style: none; color: var(--link); font: .76rem/1.7 var(--mono); cursor: pointer; }
+.background summary { display: flex; align-items: center; gap: 1rem; width: fit-content; list-style: none; color: var(--link); font: 500 .85rem/1.7 var(--mono); cursor: pointer; }
 .background summary::-webkit-details-marker { display: none; }
 .background summary:hover { color: var(--text); }
 .details-symbol::before { content: "+"; color: var(--detail); }
@@ -179,5 +179,4 @@ h2 { color: var(--heading); font: 650 1.12rem/1.5 var(--mono); letter-spacing: .
   .project, .interest-list > div { break-inside: avoid; }
   h2, h3 { break-after: avoid; }
   .project { grid-template-columns: 180px 1fr; }
-  .background { display: none; }
 }
